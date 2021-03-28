@@ -1,7 +1,12 @@
-# My menu
+# Group 8
+
+## Team Members
+* [Gökhan Uysal][p1]
+* [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
--[home](https://github.com/myproject/wiki/Home)
+[p1]: https://github.com/uysalGokhan
+[home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
